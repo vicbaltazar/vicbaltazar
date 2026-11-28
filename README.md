@@ -6,6 +6,7 @@
   <code>✦ indie web aesthetic · stamps &amp; code · built in brazil ✦</code>
 </p>
 
+<!-- CONTACT + STAMPS -->
 <div align="center">
 
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-FF91A4?style=for-the-badge&logo=instagram&logoColor=0d1117)](https://www.instagram.com/vicfelas/)
@@ -23,14 +24,6 @@
 </div>
 
 ---
-
-### ✨ About Me
-
-> *"powered by energético, mpb and psychoanalytic ideas"*
-
-Desenvolvedora fullstack apaixonada por criar experiências completas do backend estruturado ao frontend com identidade própria. Trabalho com **Python**, **Java**, **JavaScript** e **TypeScript**, unindo lógica, estética e atenção aos detalhes.
-
-Minha stack do dia a dia passa por **React**, **Next.js**, **Tailwind CSS**, **Node.js**, **PostgreSQL**, **SQLite** e **Git** — sempre testando, refatorando e evoluindo um passo de cada vez. 🐾
 
 <img align="right" width="195px" src="https://raw.githubusercontent.com/vicbaltazar/vicbaltazar/main/snoopyyy.png" alt="Snoopy"/>
 
